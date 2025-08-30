@@ -1,0 +1,70 @@
+.btn0{
+  padding:9px 30px;
+  border-radius: 100px;
+  Margin:0px 7px 0px 0px;
+  font:15px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: 0.3s ease;
+  min-width: 100px;
+
+}
+.btn1{
+ background-color: #2ECA7F;
+ border: 1px solid #2eca7f;
+  color: white;
+  
+}
+.btn2{
+background-color: white;
+color: #1A2D62;
+ border: 1px solid #b8b9b8;
+}
+.btn2:hover{
+    background-color: #2ECA7F;
+    color: white;
+}
+.btn1:hover{
+    background-color: #1A2D62;
+}
+.explore-btn {
+    position: relative;
+    background:none;
+    color: #1A2D62;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    transition: all 0.3s ease;
+    min-width: 250px;
+    height: 70px;
+    justify-content: center;
+
+}
+.explore-btn::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 56px;
+    height: 56px;
+    background-color: #2ECA7F33;
+    border-radius: 50%;
+    z-index: 1;
+}
+.explore-btn:hover::before {
+    background-color: #2ECA7F;
+    width: 200px;
+    border-radius: 100px;
+    transition: width 0.3s ease, background-color 0.3s ease, border-radius 0.3s ease;
+
+}
+.explore-btn:hover{
+    color: white !important;
+    
+}
